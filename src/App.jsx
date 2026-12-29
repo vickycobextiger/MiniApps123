@@ -1,6 +1,6 @@
 import React, { useEffect } from "react";
 
-const DESTINATION = "https://dfxind.com/home";
+const DESTINATION = "https://dfxind.com/register";
 
 export default function App() {
   useEffect(() => {
@@ -19,7 +19,7 @@ export default function App() {
       textAlign: "center"
     }}>
       <div>
-        <h2>Opening DFXIND…</h2>
+        <h2>Opening DFXIND Registration…</h2>
         <p>If the page does not open automatically, <a href={DESTINATION} style={{color:"#9fb4ff"}}>tap here to continue</a>.</p>
       </div>
     </main>
